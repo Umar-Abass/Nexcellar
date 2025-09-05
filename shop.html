@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/shop.css" />
+    <link rel="stylesheet" href="fontawesome/css/all.css" />
+    <title>Shop - Nexcellar</title>
+  </head>
+
+  <body>
+    <section>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">NEXCELLAR</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="shop.html">Shop</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="trackorder.html">Trackorder</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="support.html">Support</a>
+              </li>
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+              <button class="btn btn-outline-success" type="submit">
+                Search
+              </button>
+              <li class="nav-item">
+                <a class="nav-link" href="cart.html"
+                  ><i class="fa fa-cart-plus"></i
+                ></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="wishlist.html"
+                  ><i class="fa fa-bookmark"></i
+                ></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="signin.html"
+                  ><i class="fa fa-user"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </section>
+
+    <section>
+      <main class="main-body">
+        <!-- Sidebar Toggle Button -->
+        <button class="btn btn-primary d-lg-none mb-2" id="sidebarToggle">
+          <i class="fa fa-bars"></i> Menu
+        </button>
+        <!-- Sidebar -->
+        <div
+          class="sidebar d-flex flex-column p-3 bg-light"
+          id="sidebarMenu"
+          style="width: 250px"
+        >
+          <div class="logo fw-bold mb-3">My Store</div>
+          <nav class="nav flex-column">
+            <span class="text-muted small mt-3 mb-1">Products</span>
+            <!-- Mobile Phones and Tablets -->
+            <a
+              class="nav-link"
+              data-bs-toggle="collapse"
+              href="#phonesMenu"
+              role="button"
+              aria-expanded="false"
+              aria-controls="phonesMenu"
+            >
+              Mobile Phones and Tablets
+            </a>
+            <div class="collapse ps-3" id="phonesMenu">
+              <a class="nav-link" data-bs-toggle="pill" href="#ios">Iphone</a>
+              <a class="nav-link" data-bs-toggle="pill" href="#samsung"
+                >Samsung</a
+              >
+              <a class="nav-link" data-bs-toggle="pill" href="#tecno">Tecno</a>
+              <a class="nav-link" data-bs-toggle="pill" href="#infinix"
+                >Infinix</a
+              >
+              <a class="nav-link" data-bs-toggle="pill" href="#itel">Itel</a>
+              <a class="nav-link" data-bs-toggle="pill" href="#nokia">Nokia</a>
+              <a class="nav-link" data-bs-toggle="pill" href="#vivo">Vivo</a>
+              <a class="nav-link" data-bs-toggle="pill" href="#honor">Honor</a>
+              <a class="nav-link" data-bs-toggle="pill" href="#xiaomi"
+                >Xiaomi</a
+              >
+            </div>
+            <!-- Laptops and Computers -->
+            <a
+              class="nav-link"
+              data-bs-toggle="collapse"
+              href="#laptopsMenu"
+              role="button"
+              aria-expanded="false"
+              aria-controls="laptopsMenu"
+            >
+              Laptops and Computers
+            </a>
+            <div class="collapse ps-3" id="laptopsMenu">
+              <a class="nav-link" data-bs-toggle="pill" href="#hp">HP</a>
+              <a class="nav-link" data-bs-toggle="pill" href="#macbook"
+                >MacBook</a
+              >
+              <a class="nav-link" data-bs-toggle="pill" href="#dell">Dell</a>
+              <a class="nav-link" data-bs-toggle="pill" href="#lenovo"
+                >Lenovo</a
+              >
+              <a class="nav-link" data-bs-toggle="pill" href="#asus">Asus</a>
+              <a class="nav-link" data-bs-toggle="pill" href="#acer">Acer</a>
+            </div>
+            <!-- Accessories -->
+            <a class="nav-link" data-bs-toggle="pill" href="#accessories"
+              >Accessories</a
+            >
+            <!-- Offers -->
+            <a class="nav-link" data-bs-toggle="pill" href="#deals">Offers</a>
+            <span class="text-muted small mt-3 mb-1">Account</span>
+            <a class="nav-link" href="cart.html">Cart</a>
+            <!-- <a class="nav-link" data-bs-toggle="pill" href="#settings">Settings</a> -->
+          </nav>
+        </div>
+        <!-- Sidebar Overlay -->
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+        <!-- Content -->
+        <div class="content">
+          <div class="tab-content">
+            <!-- Iphone -->
+            <div class="tab-pane fade show active" id="ios">
+              <h1>Apple iPhones</h1>
+              <p>
+                Discover the latest and most popular iPhones, including new and
+                certified pre-owned models. Enjoy seamless performance, stunning
+                cameras, and the latest iOS features.
+              </p>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <img
+                      src="images/XR.jpg"
+                      class="card-img-top"
+                      alt="Iphone XR"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title">Iphone XR</h5>
+                      <p class="card-text">
+                        Storage: 128gb <br />
+                        Battery Health: 89% <br />
+                        Price: 250,000 <br />
+                        <a class="mt-3 btn btn-primary" href="#" role="button"
+                          >Buy Now</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <!-- Add more iPhone cards as needed -->
+              </div>
+            </div>
+            <!-- Samsung -->
+            <div class="tab-pane fade" id="samsung">
+              <h1>Samsung Phones</h1>
+              <p>
+                Explore our range of Samsung Galaxy smartphones and tablets.
+                Experience vibrant displays, powerful processors, and
+                long-lasting batteries.
+              </p>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <img
+                      src="images/s21.jpg"
+                      class="card-img-top"
+                      alt="Samsung Galaxy S21"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title">Samsung Galaxy S21</h5>
+                      <p class="card-text">
+                        Storage: 256gb <br />
+                        Battery: 4000mAh <br />
+                        Camera: 64MP <br />
+                        Price: 350,000 <br />
+                        <a class="mt-3 btn btn-primary" href="#" role="button"
+                          >Buy Now</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Tecno -->
+            <div class="tab-pane fade" id="tecno">
+              <h1>Tecno Phones</h1>
+              <p>
+                Shop affordable and reliable Tecno smartphones, perfect for
+                everyday use and packed with innovative features.
+              </p>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <img
+                      src="images/camon 17.png"
+                      class="card-img-top"
+                      alt="Tecno Camon 17"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title">Tecno Camon 17</h5>
+                      <p class="card-text">
+                        Storage: 128gb <br />
+                        Battery: 5000mAh <br />
+                        Camera: 48MP <br />
+                        Price: 90,000 <br />
+                        <a class="mt-3 btn btn-primary" href="#" role="button"
+                          >Buy Now</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Infinix -->
+            <div class="tab-pane fade" id="infinix">
+              <h1>Infinix Phones</h1>
+              <p>
+                Find the latest Infinix models with impressive battery life and
+                stylish designs at unbeatable prices.
+              </p>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <img
+                      src="images/infinixhoti.webp"
+                      class="card-img-top"
+                      alt="Infinix Hot 10"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title">Infinix Hot 10</h5>
+                      <p class="card-text">
+                        Storage: 64gb <br />
+                        Battery: 5200mAh <br />
+                        Camera: 16MP <br />
+                        Price: 70,000 <br />
+                        <a class="mt-3 btn btn-primary" href="#" role="button"
+                          >Buy Now</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Itel -->
+            <div class="tab-pane fade" id="itel">
+              <h1>Itel Phones</h1>
+              <p>
+                Browse our collection of Itel phones, known for their
+                simplicity, durability, and value for money.
+              </p>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <img
+                      src="images/Itel-A56.jpg"
+                      class="card-img-top"
+                      alt="Itel A56"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title">Itel A56</h5>
+                      <p class="card-text">
+                        Storage: 32gb <br />
+                        Battery: 4000mAh <br />
+                        Camera: 8MP <br />
+                        Price: 55,000 <br />
+                        <a class="mt-3 btn btn-primary" href="#" role="button"
+                          >Buy Now</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Nokia -->
+            <div class="tab-pane fade" id="nokia">
+              <h1>Nokia Phones</h1>
+              <p>
+                Rediscover the trusted Nokia brand with modern smartphones and
+                classic feature phones for all needs.
+              </p>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <img
+                      src="images/nokia.jpg"
+                      class="card-img-top"
+                      alt="Nokia G20"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title">Nokia G20</h5>
+                      <p class="card-text">
+                        Storage: 64gb <br />
+                        Battery: 5050mAh <br />
+                        Camera: 48MP <br />
+                        Price: 195,000 <br />
+                        <a class="mt-3 btn btn-primary" href="#" role="button"
+                          >Buy Now</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Vivo -->
+            <div class="tab-pane fade" id="vivo">
+              <h1>Vivo Phones</h1>
+              <p>
+                Check out Vivo’s innovative smartphones, offering great cameras
+                and sleek designs for tech enthusiasts.
+              </p>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <img
+                      src="images/vivo.png"
+                      class="card-img-top"
+                      alt="Vivo Y20"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title">Vivo Y20</h5>
+                      <p class="card-text">
+                        Storage: 64gb <br />
+                        Battery: 5000mAh <br />
+                        Camera: 13MP <br />
+                        Price: 80,000 <br />
+                        <a class="mt-3 btn btn-primary" href="#" role="button"
+                          >Buy Now</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Honor -->
+            <div class="tab-pane fade" id="honor">
+              <h1>Honor Phones</h1>
+              <p>
+                Shop the latest Honor smartphones, combining style and
+                performance at competitive prices.
+              </p>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <img
+                      src="images/honor.jpg"
+                      class="card-img-top"
+                      alt="Honor 9X"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title">Honor 9X</h5>
+                      <p class="card-text">
+                        Storage: 128gb <br />
+                        Battery: 4000mAh <br />
+                        Camera: 48MP <br />
+                        Price: 110,000 <br />
+                        <a class="mt-3 btn btn-primary" href="#" role="button"
+                          >Buy Now</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Xiaomi -->
+            <div class="tab-pane fade" id="xiaomi">
+              <h1>Xiaomi Phones</h1>
+              <p>
+                Discover Xiaomi’s range of feature-rich smartphones, known for
+                their value and cutting-edge technology.
+              </p>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <img
+                      src="images/xiaomi.jpg"
+                      class="card-img-top"
+                      alt="Xiaomi Redmi Note 10"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title">Xiaomi Redmi Note 10</h5>
+                      <p class="card-text">
+                        Storage: 128gb <br />
+                        Battery: 5000mAh <br />
+                        Camera: 48MP <br />
+                        Price: 100,000 <br />
+                        <a class="mt-3 btn btn-primary" href="#" role="button"
+                          >Buy Now</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- HP -->
+            <div class="tab-pane fade" id="hp">
+              <h1>HP Laptops</h1>
+              <p>
+                Browse HP laptops for work, study, and gaming. Reliable
+                performance and sleek designs for every need.
+              </p>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <img
+                      src="images/hp.jpg"
+                      class="card-img-top"
+                      alt="HP Pavilion"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title">HP Pavilion</h5>
+                      <p class="card-text">
+                        RAM: 8GB <br />
+                        Storage: 512GB SSD <br />
+                        Processor: Intel i5 <br />
+                        Price: 1,000,000 <br />
+                        <a class="mt-3 btn btn-primary" href="#" role="button"
+                          >Buy Now</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- MacBook -->
+            <div class="tab-pane fade" id="macbook">
+              <h1>Apple MacBooks</h1>
+              <p>
+                Experience the power and elegance of Apple MacBooks, featuring
+                Retina displays and the latest M-series chips.
+              </p>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <img
+                      src="images/macbook.jpg"
+                      class="card-img-top"
+                      alt="MacBook Air"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title">MacBook Air</h5>
+                      <p class="card-text">
+                        RAM: 8GB <br />
+                        Storage: 256GB SSD <br />
+                        Chip: Apple M1 <br />
+                        Price: 8 00,000 <br />
+                        <a class="mt-3 btn btn-primary" href="#" role="button"
+                          >Buy Now</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Dell -->
+            <div class="tab-pane fade" id="dell">
+              <h1>Dell Laptops</h1>
+              <p>
+                Find Dell laptops built for productivity and durability, from
+                Inspiron to XPS series.
+              </p>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <img
+                      src="images/dell.jpg"
+                      class="card-img-top"
+                      alt="Dell Inspiron"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title">Dell Inspiron</h5>
+                      <p class="card-text">
+                        RAM: 8GB <br />
+                        Storage: 1TB HDD <br />
+                        Processor: Intel i5 <br />
+                        Price: 920,000 <br />
+                        <a class="mt-3 btn btn-primary" href="#" role="button"
+                          >Buy Now</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Lenovo -->
+            <div class="tab-pane fade" id="lenovo">
+              <h1>Lenovo Laptops</h1>
+              <p>
+                Shop Lenovo’s ThinkPad and IdeaPad series for business and
+                personal computing.
+              </p>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <img
+                      src="images/lenovo.jpg"
+                      class="card-img-top"
+                      alt="Lenovo ThinkPad"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title">Lenovo ThinkPad</h5>
+                      <p class="card-text">
+                        RAM: 16GB <br />
+                        Storage: 512GB SSD <br />
+                        Processor: Intel i7 <br />
+                        Price: 800,000 <br />
+                        <a class="mt-3 btn btn-primary" href="#" role="button"
+                          >Buy Now</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Asus -->
+            <div class="tab-pane fade" id="asus">
+              <h1>Asus Laptops</h1>
+              <p>
+                Explore Asus laptops for gaming, creativity, and everyday use,
+                known for their innovation and quality.
+              </p>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <img
+                      src="images/asus.jpg"
+                      class="card-img-top"
+                      alt="Asus VivoBook"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title">Asus VivoBook</h5>
+                      <p class="card-text">
+                        RAM: 8GB <br />
+                        Storage: 256GB SSD <br />
+                        Processor: Intel i3 <br />
+                        Price: 450,000 <br />
+                        <a class="mt-3 btn btn-primary" href="#" role="button"
+                          >Buy Now</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Acer -->
+            <div class="tab-pane fade" id="acer">
+              <h1>Acer Laptops</h1>
+              <p>
+                Discover Acer’s affordable and reliable laptops, perfect for
+                students and professionals alike.
+              </p>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <img
+                      src="images/acer aspire.jpg"
+                      class="card-img-top"
+                      alt="Acer Aspire"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title">Acer Aspire</h5>
+                      <p class="card-text">
+                        RAM: 4GB <br />
+                        Storage: 500GB HDD <br />
+                        Processor: Intel i3 <br />
+                        Price: 200,000 <br />
+                        <a class="mt-3 btn btn-primary" href="#" role="button"
+                          >Buy Now</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Accessories -->
+            <div class="tab-pane fade" id="accessories">
+              <h1>Accessories</h1>
+              <p>
+                Find chargers, cases, headphones, screen protectors, and more to
+                complement your devices.
+              </p>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <img
+                      src="images/accessory.jpg"
+                      class="card-img-top"
+                      alt="Wireless Earbuds"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title">Wireless Earbuds</h5>
+                      <p class="card-text">
+                        Bluetooth 5.0 <br />
+                        Battery: 24hr <br />
+                        Price: 15,000 <br />
+                        <a class="mt-3 btn btn-primary" href="#" role="button"
+                          >Buy Now</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Offers -->
+            <div class="tab-pane fade" id="deals">
+              <h1>Special Offers</h1>
+              <p>
+                Don’t miss our latest deals and discounts on phones, laptops,
+                and accessories. Shop and save today!
+              </p>
+              <div class="alert alert-success">
+                Save 10% on all iPhones this week!
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <footer class="text-center text-lg-start">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 col-md-6">
+            <h5 class="mb-3">NEXCELLAR</h5>
+            <p>
+              Your trusted hub for gadgets and smart technology. Connecting you
+              with affordable and innovative tech solutions.
+            </p>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <h6 class="mb-3">Quick Links</h6>
+            <ul class="list-unstyled">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#">Shop</a></li>
+              <li><a href="#">Track Order</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="support.html">Support</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h6 class="mb-3">Support</h6>
+            <ul class="list-unstyled">
+              <li><a href="#">FAQs</a></li>
+              <li><a href="#">Shipping & Returns</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms & Conditions</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h6 class="mb-3">Contact Us</h6>
+            <p>Email: support@beetechhub.com</p>
+            <p>Phone: +234 801 234 5678</p>
+            <div>
+              <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom text-center">
+          &copy; 2025 NEXCELLAR. All Rights Reserved.
+        </div>
+      </div>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script>
+      const sidebar = document.getElementById("sidebarMenu");
+      const toggleBtn = document.getElementById("sidebarToggle");
+      const overlay = document.getElementById("sidebarOverlay");
+
+      toggleBtn.addEventListener("click", function () {
+        sidebar.classList.toggle("open");
+        overlay.style.display = sidebar.classList.contains("open")
+          ? "block"
+          : "none";
+      });
+
+      overlay.addEventListener("click", function () {
+        sidebar.classList.remove("open");
+        overlay.style.display = "none";
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,114 @@
+<div class="col">
+                    <div class="card h-100">
+                      <img
+                        src="images/2d9d665da74c460388fdfc6dfc7bffc5.jpg"
+                        class="card-img-top"
+                        alt="Iphone XR"
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title">Iphone XR</h5>
+                        <p class="card-text">
+                          Storage: 128gb <br />
+                          Battery Health: 85%
+                        </p>
+                        <!-- Button to open modal -->
+                        <button
+                          class="btn btn-primary"
+                          data-bs-toggle="modal"
+                          data-bs-target="#product1"
+                        >
+                          View Details
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+
+                  Modal
+                  <div
+                    class="modal fade"
+                    id="product1"
+                    tabindex="-1"
+                    aria-hidden="true"
+                  >
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <button
+                            type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal"
+                          ></button>
+                        </div>
+
+                        <div class="modal-body">
+                          <div class="row">
+                            <!-- Image Section -->
+                            <div class="col-md-6 text-center">
+                              <img
+                                src="images/2d9d665da74c460388fdfc6dfc7bffc5.jpg"
+                                class="img-fluid rounded"
+                                alt="Iphone XR"
+                              />
+                            </div>
+
+                            <!-- Details Section -->
+                            <div class="col-md-6">
+                              <h4>Iphone XR</h4>
+                              <p><strong>Storage:</strong> 128gb</p>
+                              <p><strong>Battery Health:</strong> 85%</p>
+                              <p>
+                                <strong>Condition:</strong> Changed battery and
+                                screen
+                              </p>
+                              <p><strong>Price:</strong> ₦130,000</p>
+                              <div class="mt-3">
+                                <a href="#" class="btn btn-success">Buy Now</a>
+                                <button
+                                  type="button"
+                                  class="btn btn-secondary"
+                                  data-bs-dismiss="modal"
+                                >
+                                  Close
+                                </button>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+
+
+
+
+                            <!-- Mobile Phones and Tablets -->
+          <a class="nav-link" data-bs-toggle="collapse" href="#phonesMenu" role="button" aria-expanded="false"
+            aria-controls="phonesMenu">
+            Mobile Phones and Tablets
+          </a>
+          <div class="collapse ps-3" id="phonesMenu">
+            <a class="nav-link" data-bs-toggle="pill" href="#ios">Iphone</a>
+            <a class="nav-link" data-bs-toggle="pill" href="#samsung">Samsung</a>
+            <a class="nav-link" data-bs-toggle="pill" href="#gyfftft">Tecno</a>
+            <a class="nav-link" data-bs-toggle="pill" href="#">Infinix</a>
+            <a class="nav-link" data-bs-toggle="pill" href="#">Itel</a>
+            <a class="nav-link" data-bs-toggle="pill" href="#">Nokia</a>
+            <a class="nav-link" data-bs-toggle="pill" href="#">Vivo</a>
+            <a class="nav-link" data-bs-toggle="pill" href="#">Honor</a>
+            <a class="nav-link" data-bs-toggle="pill" href="#">Xiaomi</a>
+          </div>
+
+          <!-- Laptops and Computers -->
+          <a class="nav-link" data-bs-toggle="collapse" href="#laptopsMenu" role="button" aria-expanded="false"
+            aria-controls="laptopsMenu">
+            Laptops and Computers
+          </a>
+          <div class="collapse ps-3" id="laptopsMenu">
+            <a class="nav-link" href="#">HP</a>
+            <a class="nav-link" href="#">MacBook</a>
+            <a class="nav-link" href="#">Dell</a>
+            <a class="nav-link" href="#">Lenovo</a>
+            <a class="nav-link" href="#">Asus</a>
+            <a class="nav-link" href="#">Acer</a>
+          </div>

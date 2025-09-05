@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Track Order - Nexcellar</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/trackorder.css" />
+    <link rel="stylesheet" href="fontawesome/css/all.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">NEXCELLAR</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="shop.html">Shop</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="trackorder.html">Trackorder</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="support.html">Support</a>
+            </li>
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              Search
+            </button>
+            <li class="nav-item">
+              <a class="nav-link" href="cart.html"
+                ><i class="fa fa-cart-plus"></i
+              ></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="wishlist.html"
+                ><i class="fa fa-bookmark"></i
+              ></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="signin.html"
+                ><i class="fa fa-user"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="track-order-section py-5">
+      <div class="container">
+        <h2 class="mb-4 text-center">Track Your Order</h2>
+        <form class="track-form mx-auto mb-5" style="max-width: 500px">
+          <div class="input-group">
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter Order ID or Email"
+              required
+            />
+            <button class="btn btn-primary" type="submit">Track</button>
+          </div>
+        </form>
+
+        <!-- Order Summary Example -->
+        <div
+          class="order-summary card shadow-sm mb-4 mx-auto"
+          style="max-width: 600px"
+        >
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <div>
+                <h5 class="mb-1">Order #123456</h5>
+                <span class="badge bg-success">Paid</span>
+              </div>
+              <div>
+                <span class="text-muted small">Placed on: 2025-09-05</span>
+              </div>
+            </div>
+            <div class="mb-2">
+              <strong>Shipping to:</strong> John Doe, 123 Main St, Lagos
+            </div>
+            <div class="mb-2">
+              <strong>Items:</strong> iPhone XR, Samsung Galaxy S21
+            </div>
+            <div><strong>Total:</strong> ₦600,000</div>
+          </div>
+        </div>
+
+        <!-- Order Status Tracker -->
+        <div class="order-tracker mx-auto mb-5" style="max-width: 600px">
+          <div class="tracker d-flex justify-content-between position-relative">
+            <div class="step completed">
+              <div class="circle"><i class="fa fa-check"></i></div>
+              <div class="label">Order Placed</div>
+            </div>
+            <div class="step completed">
+              <div class="circle"><i class="fa fa-check"></i></div>
+              <div class="label">Processing</div>
+            </div>
+            <div class="step completed">
+              <div class="circle"><i class="fa fa-truck"></i></div>
+              <div class="label">Shipped</div>
+            </div>
+            <div class="step">
+              <div class="circle"><i class="fa fa-home"></i></div>
+              <div class="label">Delivered</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="text-center text-lg-start bg-dark text-light py-4">
+      <div class="container">
+        <div class="footer-bottom text-center">
+          &copy; 2025 NEXCELLAR. All Rights Reserved.
+        </div>
+      </div>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

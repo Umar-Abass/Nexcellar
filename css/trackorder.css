@@ -1,0 +1,85 @@
+.track-order-section {
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+.order-summary {
+  border-radius: 12px;
+}
+
+.order-tracker {
+  padding: 30px 0 10px 0;
+}
+
+.tracker {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.tracker::before {
+  content: '';
+  position: absolute;
+  top: 24px;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: #e0e0e0;
+  z-index: 0;
+}
+
+.step {
+  position: relative;
+  text-align: center;
+  flex: 1;
+  z-index: 1;
+}
+
+.step .circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #e0e0e0;
+  margin: 0 auto 8px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: #6c757d;
+  border: 3px solid #e0e0e0;
+  transition: background 0.3s, border 0.3s;
+}
+
+.step.completed .circle {
+  background: #3b82f6;
+  color: #fff;
+  border-color: #3b82f6;
+}
+
+.step .label {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+@media (max-width: 576px) {
+  .order-summary, .order-tracker {
+    max-width: 100%;
+    padding: 0 5px;
+  }
+  .tracker {
+    flex-direction: column;
+    gap: 18px;
+  }
+  .tracker::before {
+    display: none;
+  }
+  .step .circle {
+    width: 38px;
+    height: 38px;
+    font-size: 1.1rem;
+  }
+  .step .label {
+    font-size: 0.9rem;
+  }
+}

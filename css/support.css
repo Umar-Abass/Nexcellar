@@ -1,0 +1,91 @@
+footer {
+    background-color: #0d1b2a;
+    color: #f8f9fa;
+    padding: 40px 0;
+    overflow-x: hidden; /* prevents horizontal scroll */
+  }
+  footer a {
+    color: #adb5bd;
+    text-decoration: none;
+  }
+  footer a:hover {
+    color: #ffd60a;
+  }
+  .footer-bottom {
+    border-top: 1px solid #495057;
+    margin-top: 20px;
+    padding-top: 15px;
+    font-size: 14px;
+    color: #adb5bd;
+  }
+
+  .sup{
+    line-height: 2rem;
+  }
+  
+  /* .row{
+    border: 2px solid black;
+    padding: 20px 0px;
+    border-radius: 15px;
+    padding-left: 200px;
+  } */
+
+  .im{
+    border-radius: 15px;
+  }
+
+  /* Tablet (max-width: 991px) */
+@media (max-width: 991px) {
+  .im {
+    width: 100% !important;
+    height: 320px !important;
+    object-fit: cover;
+    margin-top: 20px;
+  }
+  .footer-bottom {
+    font-size: 13px;
+    padding-top: 10px;
+  }
+  footer .row > div {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  iframe {
+    width: 100% !important;
+    height: 300px !important;
+  }
+}
+
+/* Mobile (max-width: 576px) */
+@media (max-width: 576px) {
+  .container {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+  .im {
+    width: 100% !important;
+    height: 180px !important;
+    margin-top: 15px;
+  }
+  iframe {
+    width: 100% !important;
+    height: 180px !important;
+  }
+  .footer-bottom {
+    font-size: 11px;
+    padding-top: 8px;
+  }
+  footer {
+    padding: 20px 0;
+  }
+  footer .row > div {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  h2, h5 {
+    font-size: 1.2rem;
+  }
+  .sup {
+    font-size: 0.95rem;
+  }
+}
