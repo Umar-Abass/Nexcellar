@@ -115,6 +115,9 @@ footer {
 
 /* Mobile (max-width: 576px) */
 @media (max-width: 576px) {
+    .carousel-item {
+    height: 70vh;
+  }   
   .carousel-caption h1 {
     font-size: 1.3rem;
   }
