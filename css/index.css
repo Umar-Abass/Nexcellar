@@ -1,90 +1,116 @@
 .fa-solid {
-    color: white;
+  color: white;
 }
 
-
 .carousel-item {
-    height: 90vh;
-    /* Full screen height */
-    min-height: 400px;
-    background: no-repeat center center scroll;
-    background-size: cover;
-    position: relative;
-}   
+  height: 90vh;
+  /* Full screen height */
+  min-height: 400px;
+  background: no-repeat center center scroll;
+  background-size: cover;
+  position: relative;
+}
 
 .carousel-overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgba(0, 0, 0, 0.5);
-    z-index: 1;
-
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
 }
 
 .carousel-caption {
-    bottom: 50%;
-    transform: translateY(50%);
-    position: absolute;
-    z-index: 2;
+  bottom: 50%;
+  transform: translateY(50%);
+  position: absolute;
+  z-index: 2;
 }
 
-.carousel-caption h1 {  
-    font-size: 3rem;
-    font-weight: bold;
+.carousel-caption h1 {
+  font-size: 3rem;
+  font-weight: bold;
 }
 
 .carousel-caption p {
-    font-size: 1.2rem;
+  font-size: 1.2rem;
 }
 
-.deals{
-    /* color: teal; */
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+.deals {
+  /* color: teal; */
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
 }
 
-.card-img-top{
-    height: 190px;
-    width: 300px;
+.card-img-top {
+  height: 100%;
+  width: 200px;
+  object-fit: cover;
 }
 
-.btn-primary{
-    margin: 10px 30px;
+
+
+.d-flex {
+  margin-right: 0;
 }
 
-.d-flex{
-  margin-right: 450px;
+.p-auto {
+  padding-left: 30px;
+  padding-top: 10px;
 }
 
-.card-body{
-    text-align: center;
+.card-body {
+  text-align: center;
 }
 
-.row{
-    width: 99dvw;
+.row {
+  width: 100%;
+  margin-right: 0;
+  margin-left: 0;
 }
 
 footer {
-    background-color: #0d1b2a;
-    color: #f8f9fa;
-    padding: 40px 0;
-    overflow-x: hidden; /* prevents horizontal scroll */
-  }
-  footer a {
-    color: #adb5bd;
-    text-decoration: none;
-  }
-  footer a:hover {
-    color: #ffd60a;
-  }
-  .footer-bottom {
-    border-top: 1px solid #495057;
-    margin-top: 20px;
-    padding-top: 15px;
-    font-size: 14px;
-    color: #adb5bd;
-  }
+  background-color: #0d1b2a;
+  color: #f8f9fa;
+  padding: 40px 0;
+  overflow-x: hidden; /* prevents horizontal scroll */
+}
+footer a {
+  color: #adb5bd;
+  text-decoration: none;
+}
+footer a:hover {
+  color: #ffd60a;
+}
+.footer-bottom {
+  border-top: 1px solid #495057;
+  margin-top: 20px;
+  padding-top: 15px;
+  font-size: 14px;
+  color: #adb5bd;
+}
+/* Brand Tabs Horizontal Scroll */
+.brand-tabs {
+  flex-wrap: wrap !important;
+  overflow-x: visible !important;
+  white-space: normal !important;
+  justify-content: center;
+  gap: 8px;
+  padding-left: 0;
+  padding-right: 0;
+}
+.brand-tabs .nav-link {
+  min-width: 90px;
+  text-align: center;
+  margin-bottom: 2px;
+  font-weight: 500;
+}
+.brand-tabs .nav-link.active {
+  background: #ff2e2e;
+  color: #fff !important;
+}
+
+/* Responsive product grid and card images */
 
 
 /* Tablet (max-width: 991px) */
@@ -95,7 +121,8 @@ footer {
   .carousel-caption p {
     font-size: 1.1rem;
   }
-  .row-cols-md-4 > .col, .row-cols-md-6 > .col {
+  .row-cols-md-4 > .col,
+  .row-cols-md-6 > .col {
     flex: 0 0 50%;
     max-width: 50%;
   }
@@ -111,27 +138,42 @@ footer {
   /* .d-flex{
   margin-right: 0px;
 } */
+
+  .brand-tabs .nav-link {
+    min-width: 80px;
+    font-size: 1rem;
+    padding: 0.4rem 0.7rem;
+  }
+  .latest-deals-section .card-img-top {
+    height: 140px;
+    object-fit: cover;
+  }
+  .latest-deals-section .card-title {
+    font-size: 1rem;
+  }
 }
+
 
 /* Mobile (max-width: 576px) */
 @media (max-width: 576px) {
-    .carousel-item {
+  .carousel-item {
     height: 70vh;
-  }   
+  }
   .carousel-caption h1 {
     font-size: 1.3rem;
   }
   .carousel-caption p {
     font-size: 0.95rem;
   }
-  .row-cols-md-4 > .col, .row-cols-md-6 > .col {
+  .row-cols-md-4 > .col,
+  .row-cols-md-6 > .col {
     flex: 0 0 100%;
     max-width: 100%;
   }
   .card-img-top {
     width: 100%;
     height: 140px;
-    object-fit: cover;
+    /* object-fit: cover; */
   }
   .col {
     margin: 10px 0;
@@ -147,7 +189,26 @@ footer {
     font-size: 12px;
     padding-top: 10px;
   }
-    /* .d-flex{
+  /* .d-flex{
   margin-right: 0px;
 } */
+  .brand-tabs .nav-link {
+    min-width: 70px;
+    font-size: 0.95rem;
+    padding: 0.35rem 0.5rem;
+  }
+  .latest-deals-section .row {
+    --bs-gutter-x: 0.5rem;
+  }
+  .latest-deals-section .card-img-top {
+    height: 100px;
+    object-fit: cover;
+  }
+  .latest-deals-section .card-title {
+    font-size: 0.95rem;
+  }
+  .latest-deals-section .btn {
+    font-size: 0.95rem;
+    padding: 0.3rem 0.5rem;
+  }
 }
