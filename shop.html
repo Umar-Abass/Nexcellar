@@ -3,666 +3,537 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop - Nexcellar</title>
     <link rel="stylesheet" href="css/bootstrap.min.css" />
     <link rel="stylesheet" href="css/shop.css" />
     <link rel="stylesheet" href="fontawesome/css/all.css" />
-    <title>Shop - Nexcellar</title>
   </head>
-
   <body>
-    <section>
-      <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <div class="container">
-          <a class="navbar-brand" href="index.html">NEXCELLAR</a>
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarNav"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-              <li class="nav-item">
-                <a class="nav-link" href="index.html">Home</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="shop.html">Shop</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="trackorder.html">Trackorder</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="about.html">About</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="support.html">Support</a>
-              </li>
-              <input
-                class="form-control me-2"
-                type="search"
-                placeholder="Search"
-                aria-label="Search"
-              />
-              <button class="btn btn-outline-success" type="submit">
-                Search
-              </button>
-              <li class="nav-item">
-                <a class="nav-link" href="cart.html"
-                  ><i class="fa fa-cart-plus"></i
-                ></a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="wishlist.html"
-                  ><i class="fa fa-bookmark"></i
-                ></a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="signin.html"
-                  ><i class="fa fa-user"></i
-                ></a>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </nav>
-    </section>
-
-    <section>
-      <main class="main-body">
-        <!-- Sidebar Toggle Button -->
-        <button class="btn btn-primary btn-sm rounded-circle d-lg-none mb-2" id="sidebarToggle"title="Open Menu" style="width: 50px; height: 38px; display: flex; align-items: center; justify-content: center;">
-          <i class="fa fa-bars"></i> Menu
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">NEXCELLAR</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
         </button>
-        <!-- Sidebar -->
-        <div
-          class="sidebar d-flex flex-column p-3 bg-light"
-          id="sidebarMenu"
-          style="width: 250px"
-        >
-          <div class="logo fw-bold mb-3">My Store</div>
-          <nav class="nav flex-column">
-            <span class="text-muted small mt-3 mb-1">Products</span>
-            <!-- Mobile Phones and Tablets -->
-            <a
-              class="nav-link"
-              data-bs-toggle="collapse"
-              href="#phonesMenu"
-              role="button"
-              aria-expanded="false"
-              aria-controls="phonesMenu"
-            >
-              Mobile Phones and Tablets
-            </a>
-            <div class="collapse ps-3" id="phonesMenu">
-              <a class="nav-link" data-bs-toggle="pill" href="#ios">Iphone</a>
-              <a class="nav-link" data-bs-toggle="pill" href="#samsung"
-                >Samsung</a
-              >
-              <a class="nav-link" data-bs-toggle="pill" href="#tecno">Tecno</a>
-              <a class="nav-link" data-bs-toggle="pill" href="#infinix"
-                >Infinix</a
-              >
-              <a class="nav-link" data-bs-toggle="pill" href="#itel">Itel</a>
-              <a class="nav-link" data-bs-toggle="pill" href="#nokia">Nokia</a>
-              <a class="nav-link" data-bs-toggle="pill" href="#vivo">Vivo</a>
-              <a class="nav-link" data-bs-toggle="pill" href="#honor">Honor</a>
-              <a class="nav-link" data-bs-toggle="pill" href="#xiaomi"
-                >Xiaomi</a
-              >
-            </div>
-            <!-- Laptops and Computers -->
-            <a
-              class="nav-link"
-              data-bs-toggle="collapse"
-              href="#laptopsMenu"
-              role="button"
-              aria-expanded="false"
-              aria-controls="laptopsMenu"
-            >
-              Laptops and Computers
-            </a>
-            <div class="collapse ps-3" id="laptopsMenu">
-              <a class="nav-link" data-bs-toggle="pill" href="#hp">HP</a>
-              <a class="nav-link" data-bs-toggle="pill" href="#macbook"
-                >MacBook</a
-              >
-              <a class="nav-link" data-bs-toggle="pill" href="#dell">Dell</a>
-              <a class="nav-link" data-bs-toggle="pill" href="#lenovo"
-                >Lenovo</a
-              >
-              <a class="nav-link" data-bs-toggle="pill" href="#asus">Asus</a>
-              <a class="nav-link" data-bs-toggle="pill" href="#acer">Acer</a>
-            </div>
-            <!-- Accessories -->
-            <a class="nav-link" data-bs-toggle="pill" href="#accessories"
-              >Accessories</a
-            >
-            <!-- Offers -->
-            <a class="nav-link" data-bs-toggle="pill" href="#deals">Offers</a>
-            <span class="text-muted small mt-3 mb-1">Account</span>
-            <a class="nav-link" href="cart.html">Cart</a>
-            <!-- <a class="nav-link" data-bs-toggle="pill" href="#settings">Settings</a> -->
-          </nav>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" href="shop.html">Shop</a></li>
+            <li class="nav-item"><a class="nav-link" href="trackorder.html">Trackorder</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="support.html">Support</a></li>
+            <li class="nav-item"><a class="nav-link" href="cart.html"><i class="fa fa-cart-plus"></i></a></li>
+            <li class="nav-item"><a class="nav-link" href="wishlist.html"><i class="fa fa-bookmark"></i></a></li>
+            <li class="nav-item"><a class="nav-link" href="signin.html"><i class="fa fa-user"></i></a></li>
+          </ul>
         </div>
-        <!-- Sidebar Overlay -->
-        <div class="sidebar-overlay" id="sidebarOverlay"></div>
-        <!-- Content -->
-        <div class="content">
-          <div class="tab-content active">
-            <!-- Iphone -->
-            <div class="tab-pane fade show" id="ios">
-              <h1>Apple iPhones</h1>
-              <p>
-                Discover the latest and most popular iPhones, including new and
-                certified pre-owned models. Enjoy seamless performance, stunning
-                cameras, and the latest iOS features.
-              </p>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
+      </div>
+    </nav>
+
+    <main>
+      <!-- Mobile Phones and Tablets Section -->
+      <section class="shop-section py-4">
+        <div class="container">
+          <h2 class="deals text-center mb-4">Mobile Phones and Tablets</h2>
+          <!-- Product Filter -->
+          <form class="row g-2 align-items-center mb-3" id="phoneFilterForm" autocomplete="off">
+            <div class="col-sm-6 col-md-4">
+              <input type="text" class="form-control" id="phoneSearch" placeholder="Search product name...">
+            </div>
+            <div class="col-sm-6 col-md-4">
+              <select class="form-select" id="phonePrice">
+                <option value="">All Prices</option>
+                <option value="0-50000">Below 50,000</option>
+                <option value="50000-150000">50,000 - 150,000</option>
+                <option value="150000-300000">150,000 - 300,000</option>
+                <option value="300000-1000000">Above 300,000</option>
+              </select>
+            </div>
+          </form>
+          <!-- Brand Tabs -->
+          <ul class="nav nav-pills mb-3 justify-content-center brand-tabs flex-wrap" id="phoneTab" role="tablist" style="gap: 8px;">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="samsung-tab" data-bs-toggle="pill" data-bs-target="#samsung" type="button" role="tab" aria-controls="samsung" aria-selected="true">Samsung</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="iphones-tab" data-bs-toggle="pill" data-bs-target="#iphones" type="button" role="tab" aria-controls="iphones" aria-selected="false">IPhones</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="tecno-tab" data-bs-toggle="pill" data-bs-target="#tecno" type="button" role="tab" aria-controls="tecno" aria-selected="false">Tecno</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="infinix-tab" data-bs-toggle="pill" data-bs-target="#infinix" type="button" role="tab" aria-controls="infinix" aria-selected="false">Infinix</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="itel-tab" data-bs-toggle="pill" data-bs-target="#itel" type="button" role="tab" aria-controls="itel" aria-selected="false">Itel</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="nokia-tab" data-bs-toggle="pill" data-bs-target="#nokia" type="button" role="tab" aria-controls="nokia" aria-selected="false">Nokia</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="vivo-tab" data-bs-toggle="pill" data-bs-target="#vivo" type="button" role="tab" aria-controls="vivo" aria-selected="false">Vivo</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="honor-tab" data-bs-toggle="pill" data-bs-target="#honor" type="button" role="tab" aria-controls="honor" aria-selected="false">Honor</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="xiaomi-tab" data-bs-toggle="pill" data-bs-target="#xiaomi" type="button" role="tab" aria-controls="xiaomi" aria-selected="false">Xiaomi</button>
+            </li>
+          </ul>
+          <!-- Tab Content -->
+          <div class="tab-content" id="phoneTabContent">
+            <!-- Samsung Tab -->
+            <div class="tab-pane fade show active" id="samsung" role="tabpanel" aria-labelledby="samsung-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
                 <div class="col">
-                  <div class="card h-100">
-                    <img
-                      src="images/XR.jpg"
-                      class="card-img-top"
-                      alt="Iphone XR"
-                    />
+                  <div class="card h-100 product-card" data-name="Samsung Galaxy A07" data-price="150200">
+                    <img src="images/galaxyao7.webp" class="card-img-top" alt="Samsung Galaxy A07" />
                     <div class="card-body">
-                      <h5 class="card-title">Iphone XR</h5>
-                      <p class="card-text">
-                        Storage: 128gb <br />
-                        Battery Health: 89% <br />
-                        Price: 250,000 <br />
-                        <a class="mt-3 btn btn-primary" href="#" role="button"
-                          >Buy Now</a
-                        >
-                      </p>
+                      <h6 class="card-title">Samsung Galaxy A07 4GB + 128GB</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 150,200.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
                     </div>
                   </div>
                 </div>
-                <!-- Add more iPhone cards as needed -->
+                <!-- Add more Samsung products here, each with data-name and data-price -->
               </div>
             </div>
-            <!-- Samsung -->
-            <div class="tab-pane fade" id="samsung">
-              <h1>Samsung Phones</h1>
-              <p>
-                Explore our range of Samsung Galaxy smartphones and tablets.
-                Experience vibrant displays, powerful processors, and
-                long-lasting batteries.
-              </p>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
+            <!-- IPhones Tab -->
+            <div class="tab-pane fade" id="iphones" role="tabpanel" aria-labelledby="iphones-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
                 <div class="col">
-                  <div class="card h-100">
-                    <img
-                      src="images/s21.jpg"
-                      class="card-img-top"
-                      alt="Samsung Galaxy S21"
-                    />
+                  <div class="card h-100 product-card" data-name="iPhone 15 Pro" data-price="1200000">
+                    <img src="images/15pro.jpg" class="card-img-top" alt="iPhone 15 Pro" />
                     <div class="card-body">
-                      <h5 class="card-title">Samsung Galaxy S21</h5>
-                      <p class="card-text">
-                        Storage: 256gb <br />
-                        Battery: 4000mAh <br />
-                        Camera: 64MP <br />
-                        Price: 350,000 <br />
-                        <a class="mt-3 btn btn-primary" href="#" role="button"
-                          >Buy Now</a
-                        >
-                      </p>
+                      <h6 class="card-title">iPhone 15 Pro 128GB</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 1,200,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
                     </div>
                   </div>
                 </div>
+                <!-- Add more iPhone products here -->
               </div>
             </div>
-            <!-- Tecno -->
-            <div class="tab-pane fade" id="tecno">
-              <h1>Tecno Phones</h1>
-              <p>
-                Shop affordable and reliable Tecno smartphones, perfect for
-                everyday use and packed with innovative features.
-              </p>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
+            <!-- Tecno Tab -->
+            <div class="tab-pane fade" id="tecno" role="tabpanel" aria-labelledby="tecno-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
                 <div class="col">
-                  <div class="card h-100">
-                    <img
-                      src="images/camon 17.png"
-                      class="card-img-top"
-                      alt="Tecno Camon 17"
-                    />
+                  <div class="card h-100 product-card" data-name="Tecno Camon 20" data-price="210000">
+                    <img src="images/camon20.png" class="card-img-top" alt="Tecno Camon 20" />
                     <div class="card-body">
-                      <h5 class="card-title">Tecno Camon 17</h5>
-                      <p class="card-text">
-                        Storage: 128gb <br />
-                        Battery: 5000mAh <br />
-                        Camera: 48MP <br />
-                        Price: 90,000 <br />
-                        <a class="mt-3 btn btn-primary" href="#" role="button"
-                          >Buy Now</a
-                        >
-                      </p>
+                      <h6 class="card-title">Tecno Camon 20 8GB + 256GB</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 210,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
                     </div>
                   </div>
                 </div>
+                <!-- Add more Tecno products here -->
               </div>
             </div>
-            <!-- Infinix -->
-            <div class="tab-pane fade" id="infinix">
-              <h1>Infinix Phones</h1>
-              <p>
-                Find the latest Infinix models with impressive battery life and
-                stylish designs at unbeatable prices.
-              </p>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
+            <!-- Infinix Tab -->
+            <div class="tab-pane fade" id="infinix" role="tabpanel" aria-labelledby="infinix-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
                 <div class="col">
-                  <div class="card h-100">
-                    <img
-                      src="images/infinixhoti.webp"
-                      class="card-img-top"
-                      alt="Infinix Hot 10"
-                    />
+                  <div class="card h-100 product-card" data-name="Infinix Hot 30" data-price="130000">
+                    <img src="images/hot30.jfif" class="card-img-top" alt="Infinix Hot 30" />
                     <div class="card-body">
-                      <h5 class="card-title">Infinix Hot 10</h5>
-                      <p class="card-text">
-                        Storage: 64gb <br />
-                        Battery: 5200mAh <br />
-                        Camera: 16MP <br />
-                        Price: 70,000 <br />
-                        <a class="mt-3 btn btn-primary" href="#" role="button"
-                          >Buy Now</a
-                        >
-                      </p>
+                      <h6 class="card-title">Infinix Hot 30 8GB + 128GB</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 130,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
                     </div>
                   </div>
                 </div>
+                <!-- Add more Infinix products here -->
               </div>
             </div>
-            <!-- Itel -->
-            <div class="tab-pane fade" id="itel">
-              <h1>Itel Phones</h1>
-              <p>
-                Browse our collection of Itel phones, known for their
-                simplicity, durability, and value for money.
-              </p>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
+            <!-- Itel Tab -->
+            <div class="tab-pane fade" id="itel" role="tabpanel" aria-labelledby="itel-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
                 <div class="col">
-                  <div class="card h-100">
-                    <img
-                      src="images/Itel-A56.jpg"
-                      class="card-img-top"
-                      alt="Itel A56"
-                    />
+                  <div class="card h-100 product-card" data-name="Itel A58" data-price="45000">
+                    <img src="images/itela58.jpg" class="card-img-top" alt="Itel A58" />
                     <div class="card-body">
-                      <h5 class="card-title">Itel A56</h5>
-                      <p class="card-text">
-                        Storage: 32gb <br />
-                        Battery: 4000mAh <br />
-                        Camera: 8MP <br />
-                        Price: 55,000 <br />
-                        <a class="mt-3 btn btn-primary" href="#" role="button"
-                          >Buy Now</a
-                        >
-                      </p>
+                      <h6 class="card-title">Itel A58 2GB + 32GB</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 45,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
                     </div>
                   </div>
                 </div>
+                <!-- Add more Itel products here -->
               </div>
             </div>
-            <!-- Nokia -->
-            <div class="tab-pane fade" id="nokia">
-              <h1>Nokia Phones</h1>
-              <p>
-                Rediscover the trusted Nokia brand with modern smartphones and
-                classic feature phones for all needs.
-              </p>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
+            <!-- Nokia Tab -->
+            <div class="tab-pane fade" id="nokia" role="tabpanel" aria-labelledby="nokia-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
                 <div class="col">
-                  <div class="card h-100">
-                    <img
-                      src="images/nokia.jpg"
-                      class="card-img-top"
-                      alt="Nokia G20"
-                    />
+                  <div class="card h-100 product-card" data-name="Nokia G20" data-price="80000">
+                    <img src="images/g20.png" class="card-img-top" alt="Nokia G20" />
                     <div class="card-body">
-                      <h5 class="card-title">Nokia G20</h5>
-                      <p class="card-text">
-                        Storage: 64gb <br />
-                        Battery: 5050mAh <br />
-                        Camera: 48MP <br />
-                        Price: 195,000 <br />
-                        <a class="mt-3 btn btn-primary" href="#" role="button"
-                          >Buy Now</a
-                        >
-                      </p>
+                      <h6 class="card-title">Nokia G20 4GB + 64GB</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 80,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
                     </div>
                   </div>
                 </div>
+                <!-- Add more Nokia products here -->
               </div>
             </div>
-            <!-- Vivo -->
-            <div class="tab-pane fade" id="vivo">
-              <h1>Vivo Phones</h1>
-              <p>
-                Check out Vivo’s innovative smartphones, offering great cameras
-                and sleek designs for tech enthusiasts.
-              </p>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
+            <!-- Vivo Tab -->
+            <div class="tab-pane fade" id="vivo" role="tabpanel" aria-labelledby="vivo-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
                 <div class="col">
-                  <div class="card h-100">
-                    <img
-                      src="images/vivo.png"
-                      class="card-img-top"
-                      alt="Vivo Y20"
-                    />
+                  <div class="card h-100 product-card" data-name="Vivo Y20" data-price="75000">
+                    <img src="images/y20.png" class="card-img-top" alt="Vivo Y20" />
                     <div class="card-body">
-                      <h5 class="card-title">Vivo Y20</h5>
-                      <p class="card-text">
-                        Storage: 64gb <br />
-                        Battery: 5000mAh <br />
-                        Camera: 13MP <br />
-                        Price: 80,000 <br />
-                        <a class="mt-3 btn btn-primary" href="#" role="button"
-                          >Buy Now</a
-                        >
-                      </p>
+                      <h6 class="card-title">Vivo Y20 4GB + 64GB</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 75,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
                     </div>
                   </div>
                 </div>
+                <!-- Add more Vivo products here -->
               </div>
             </div>
-            <!-- Honor -->
-            <div class="tab-pane fade" id="honor">
-              <h1>Honor Phones</h1>
-              <p>
-                Shop the latest Honor smartphones, combining style and
-                performance at competitive prices.
-              </p>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
+            <!-- Honor Tab -->
+            <div class="tab-pane fade" id="honor" role="tabpanel" aria-labelledby="honor-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
                 <div class="col">
-                  <div class="card h-100">
-                    <img
-                      src="images/honor.jpg"
-                      class="card-img-top"
-                      alt="Honor 9X"
-                    />
+                  <div class="card h-100 product-card" data-name="Honor 9X" data-price="110000">
+                    <img src="images/honor1.jpg" class="card-img-top" alt="Honor 9X" />
                     <div class="card-body">
-                      <h5 class="card-title">Honor 9X</h5>
-                      <p class="card-text">
-                        Storage: 128gb <br />
-                        Battery: 4000mAh <br />
-                        Camera: 48MP <br />
-                        Price: 110,000 <br />
-                        <a class="mt-3 btn btn-primary" href="#" role="button"
-                          >Buy Now</a
-                        >
-                      </p>
+                      <h6 class="card-title">Honor 9X 6GB + 128GB</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 110,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
                     </div>
                   </div>
                 </div>
+                <!-- Add more Honor products here -->
               </div>
             </div>
-            <!-- Xiaomi -->
-            <div class="tab-pane fade" id="xiaomi">
-              <h1>Xiaomi Phones</h1>
-              <p>
-                Discover Xiaomi’s range of feature-rich smartphones, known for
-                their value and cutting-edge technology.
-              </p>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
+            <!-- Xiaomi Tab -->
+            <div class="tab-pane fade" id="xiaomi" role="tabpanel" aria-labelledby="xiaomi-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
                 <div class="col">
-                  <div class="card h-100">
-                    <img
-                      src="images/xiaomi.jpg"
-                      class="card-img-top"
-                      alt="Xiaomi Redmi Note 10"
-                    />
+                  <div class="card h-100 product-card" data-name="Xiaomi Redmi 10" data-price="95000">
+                    <img src="images/redmi10.webp" class="card-img-top" alt="Xiaomi Redmi 10" />
                     <div class="card-body">
-                      <h5 class="card-title">Xiaomi Redmi Note 10</h5>
-                      <p class="card-text">
-                        Storage: 128gb <br />
-                        Battery: 5000mAh <br />
-                        Camera: 48MP <br />
-                        Price: 100,000 <br />
-                        <a class="mt-3 btn btn-primary" href="#" role="button"
-                          >Buy Now</a
-                        >
-                      </p>
+                      <h6 class="card-title">Xiaomi Redmi 10 4GB + 128GB</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 95,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-            <!-- HP -->
-            <div class="tab-pane fade" id="hp">
-              <h1>HP Laptops</h1>
-              <p>
-                Browse HP laptops for work, study, and gaming. Reliable
-                performance and sleek designs for every need.
-              </p>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
-                <div class="col">
-                  <div class="card h-100">
-                    <img
-                      src="images/hp.jpg"
-                      class="card-img-top"
-                      alt="HP Pavilion"
-                    />
-                    <div class="card-body">
-                      <h5 class="card-title">HP Pavilion</h5>
-                      <p class="card-text">
-                        RAM: 8GB <br />
-                        Storage: 512GB SSD <br />
-                        Processor: Intel i5 <br />
-                        Price: 1,000,000 <br />
-                        <a class="mt-3 btn btn-primary" href="#" role="button"
-                          >Buy Now</a
-                        >
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- MacBook -->
-            <div class="tab-pane fade" id="macbook">
-              <h1>Apple MacBooks</h1>
-              <p>
-                Experience the power and elegance of Apple MacBooks, featuring
-                Retina displays and the latest M-series chips.
-              </p>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
-                <div class="col">
-                  <div class="card h-100">
-                    <img
-                      src="images/macbook.jpg"
-                      class="card-img-top"
-                      alt="MacBook Air"
-                    />
-                    <div class="card-body">
-                      <h5 class="card-title">MacBook Air</h5>
-                      <p class="card-text">
-                        RAM: 8GB <br />
-                        Storage: 256GB SSD <br />
-                        Chip: Apple M1 <br />
-                        Price: 8 00,000 <br />
-                        <a class="mt-3 btn btn-primary" href="#" role="button"
-                          >Buy Now</a
-                        >
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- Dell -->
-            <div class="tab-pane fade" id="dell">
-              <h1>Dell Laptops</h1>
-              <p>
-                Find Dell laptops built for productivity and durability, from
-                Inspiron to XPS series.
-              </p>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
-                <div class="col">
-                  <div class="card h-100">
-                    <img
-                      src="images/dell.jpg"
-                      class="card-img-top"
-                      alt="Dell Inspiron"
-                    />
-                    <div class="card-body">
-                      <h5 class="card-title">Dell Inspiron</h5>
-                      <p class="card-text">
-                        RAM: 8GB <br />
-                        Storage: 1TB HDD <br />
-                        Processor: Intel i5 <br />
-                        Price: 920,000 <br />
-                        <a class="mt-3 btn btn-primary" href="#" role="button"
-                          >Buy Now</a
-                        >
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- Lenovo -->
-            <div class="tab-pane fade" id="lenovo">
-              <h1>Lenovo Laptops</h1>
-              <p>
-                Shop Lenovo’s ThinkPad and IdeaPad series for business and
-                personal computing.
-              </p>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
-                <div class="col">
-                  <div class="card h-100">
-                    <img
-                      src="images/lenovo.jpg"
-                      class="card-img-top"
-                      alt="Lenovo ThinkPad"
-                    />
-                    <div class="card-body">
-                      <h5 class="card-title">Lenovo ThinkPad</h5>
-                      <p class="card-text">
-                        RAM: 16GB <br />
-                        Storage: 512GB SSD <br />
-                        Processor: Intel i7 <br />
-                        Price: 800,000 <br />
-                        <a class="mt-3 btn btn-primary" href="#" role="button"
-                          >Buy Now</a
-                        >
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- Asus -->
-            <div class="tab-pane fade" id="asus">
-              <h1>Asus Laptops</h1>
-              <p>
-                Explore Asus laptops for gaming, creativity, and everyday use,
-                known for their innovation and quality.
-              </p>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
-                <div class="col">
-                  <div class="card h-100">
-                    <img
-                      src="images/asus.jpg"
-                      class="card-img-top"
-                      alt="Asus VivoBook"
-                    />
-                    <div class="card-body">
-                      <h5 class="card-title">Asus VivoBook</h5>
-                      <p class="card-text">
-                        RAM: 8GB <br />
-                        Storage: 256GB SSD <br />
-                        Processor: Intel i3 <br />
-                        Price: 450,000 <br />
-                        <a class="mt-3 btn btn-primary" href="#" role="button"
-                          >Buy Now</a
-                        >
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- Acer -->
-            <div class="tab-pane fade" id="acer">
-              <h1>Acer Laptops</h1>
-              <p>
-                Discover Acer’s affordable and reliable laptops, perfect for
-                students and professionals alike.
-              </p>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
-                <div class="col">
-                  <div class="card h-100">
-                    <img
-                      src="images/acer aspire.jpg"
-                      class="card-img-top"
-                      alt="Acer Aspire"
-                    />
-                    <div class="card-body">
-                      <h5 class="card-title">Acer Aspire</h5>
-                      <p class="card-text">
-                        RAM: 4GB <br />
-                        Storage: 500GB HDD <br />
-                        Processor: Intel i3 <br />
-                        Price: 200,000 <br />
-                        <a class="mt-3 btn btn-primary" href="#" role="button"
-                          >Buy Now</a
-                        >
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- Accessories -->
-            <div class="tab-pane fade" id="accessories">
-              <h1>Accessories</h1>
-              <p>
-                Find chargers, cases, headphones, screen protectors, and more to
-                complement your devices.
-              </p>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
-                <div class="col">
-                  <div class="card h-100">
-                    <img
-                      src="images/accessory.jpg"
-                      class="card-img-top"
-                      alt="Wireless Earbuds"
-                    />
-                    <div class="card-body">
-                      <h5 class="card-title">Wireless Earbuds</h5>
-                      <p class="card-text">
-                        Bluetooth 5.0 <br />
-                        Battery: 24hr <br />
-                        Price: 15,000 <br />
-                        <a class="mt-3 btn btn-primary" href="#" role="button"
-                          >Buy Now</a
-                        >
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- Offers -->
-            <div class="tab-pane fade" id="deals">
-              <h1>Special Offers</h1>
-              <p>
-                Don’t miss our latest deals and discounts on phones, laptops,
-                and accessories. Shop and save today!
-              </p>
-              <div class="alert alert-success">
-                Save 10% on all iPhones this week!
+                <!-- Add more Xiaomi products here -->
               </div>
             </div>
           </div>
         </div>
-      </main>
-    </section>
+      </section>
+
+      <!-- Laptops and Computers Section -->
+      <section class="shop-section py-4">
+        <div class="container">
+          <h2 class="deals text-center mb-4">Laptops and Computers</h2>
+          <!-- Product Filter -->
+          <form class="row g-2 align-items-center mb-3" id="laptopFilterForm" autocomplete="off">
+            <div class="col-sm-6 col-md-4">
+              <input type="text" class="form-control" id="laptopSearch" placeholder="Search product name...">
+            </div>
+            <div class="col-sm-6 col-md-4">
+              <select class="form-select" id="laptopPrice">
+                <option value="">All Prices</option>
+                <option value="0-100000">Below 100,000</option>
+                <option value="100000-300000">100,000 - 300,000</option>
+                <option value="300000-1000000">Above 300,000</option>
+              </select>
+            </div>
+          </form>
+          <!-- Brand Tabs -->
+          <ul class="nav nav-pills mb-3 justify-content-center brand-tabs flex-wrap" id="laptopTab" role="tablist" style="gap: 8px;">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="hp-tab" data-bs-toggle="pill" data-bs-target="#hp" type="button" role="tab" aria-controls="hp" aria-selected="true">HP</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="macbook-tab" data-bs-toggle="pill" data-bs-target="#macbook" type="button" role="tab" aria-controls="macbook" aria-selected="false">MacBook</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="dell-tab" data-bs-toggle="pill" data-bs-target="#dell" type="button" role="tab" aria-controls="dell" aria-selected="false">Dell</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="lenovo-tab" data-bs-toggle="pill" data-bs-target="#lenovo" type="button" role="tab" aria-controls="lenovo" aria-selected="false">Lenovo</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="asus-tab" data-bs-toggle="pill" data-bs-target="#asus" type="button" role="tab" aria-controls="asus" aria-selected="false">Asus</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="acer-tab" data-bs-toggle="pill" data-bs-target="#acer" type="button" role="tab" aria-controls="acer" aria-selected="false">Acer</button>
+            </li>
+          </ul>
+          <!-- Tab Content -->
+          <div class="tab-content" id="laptopTabContent">
+            <!-- HP Tab -->
+            <div class="tab-pane fade show active" id="hp" role="tabpanel" aria-labelledby="hp-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                <div class="col">
+                  <div class="card h-100 product-card" data-name="HP Pavilion 15" data-price="350000">
+                    <img src="images/pavilion.webp" class="card-img-top" alt="HP Pavilion" />
+                    <div class="card-body">
+                      <h6 class="card-title">HP Pavilion 15</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 350,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Add more HP products here, each with data-name and data-price -->
+              </div>
+            </div>
+            <!-- MacBook Tab -->
+            <div class="tab-pane fade" id="macbook" role="tabpanel" aria-labelledby="macbook-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                <div class="col">
+                  <div class="card h-100 product-card" data-name="MacBook Air M1" data-price="700000">
+                    <img src="images/macair.jpg" class="card-img-top" alt="MacBook Air" />
+                    <div class="card-body">
+                      <h6 class="card-title">MacBook Air M1 256GB</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 700,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Add more MacBook products here -->
+              </div>
+            </div>
+            <!-- Dell Tab -->
+            <div class="tab-pane fade" id="dell" role="tabpanel" aria-labelledby="dell-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                <div class="col">
+                  <div class="card h-100 product-card" data-name="Dell Inspiron 15" data-price="320000">
+                    <img src="images/inspiron.avif" class="card-img-top" alt="Dell Inspiron" />
+                    <div class="card-body">
+                      <h6 class="card-title">Dell Inspiron 15</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 320,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Add more Dell products here -->
+              </div>
+            </div>
+            <!-- Lenovo Tab -->
+            <div class="tab-pane fade" id="lenovo" role="tabpanel" aria-labelledby="lenovo-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                <div class="col">
+                  <div class="card h-100 product-card" data-name="Lenovo ThinkPad X1" data-price="400000">
+                    <img src="images/thinkpad.jpg" class="card-img-top" alt="Lenovo ThinkPad" />
+                    <div class="card-body">
+                      <h6 class="card-title">Lenovo ThinkPad X1</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 400,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Add more Lenovo products here -->
+              </div>
+            </div>
+            <!-- Asus Tab -->
+            <div class="tab-pane fade" id="asus" role="tabpanel" aria-labelledby="asus-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                <div class="col">
+                  <div class="card h-100 product-card" data-name="Asus VivoBook 14" data-price="250000">
+                    <img src="images/vivobook.webp" class="card-img-top" alt="Asus VivoBook" />
+                    <div class="card-body">
+                      <h6 class="card-title">Asus VivoBook 14</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 250,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Add more Asus products here -->
+              </div>
+            </div>
+            <!-- Acer Tab -->
+            <div class="tab-pane fade" id="acer" role="tabpanel" aria-labelledby="acer-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                <div class="col">
+                  <div class="card h-100 product-card" data-name="Acer Aspire 5" data-price="180000">
+                    <img src="images/acer5.jpg" class="card-img-top" alt="Acer Aspire" />
+                    <div class="card-body">
+                      <h6 class="card-title">Acer Aspire 5</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 180,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Add more Acer products here -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Accessories Section -->
+      <section class="shop-section py-4">
+        <div class="container">
+          <h2 class="deals text-center mb-4">Accessories</h2>
+          <!-- Product Filter -->
+          <form class="row g-2 align-items-center mb-3" id="accessoriesFilterForm" autocomplete="off">
+            <div class="col-sm-6 col-md-4">
+              <input type="text" class="form-control" id="accessoriesSearch" placeholder="Search product name...">
+            </div>
+            <div class="col-sm-6 col-md-4">
+              <select class="form-select" id="accessoriesPrice">
+                <option value="">All Prices</option>
+                <option value="0-5000">Below 5,000</option>
+                <option value="5000-20000">5,000 - 20,000</option>
+                <option value="20000-1000000">Above 20,000</option>
+              </select>
+            </div>
+          </form>
+          <!-- Brand Tabs -->
+          <ul class="nav nav-pills mb-3 justify-content-center brand-tabs flex-wrap" id="accessoriesTab" role="tablist" style="gap: 8px;">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="chargers-tab" data-bs-toggle="pill" data-bs-target="#chargers" type="button" role="tab" aria-controls="chargers" aria-selected="true">Chargers</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="earphones-tab" data-bs-toggle="pill" data-bs-target="#earphones" type="button" role="tab" aria-controls="earphones" aria-selected="false">Earphones</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="powerbanks-tab" data-bs-toggle="pill" data-bs-target="#powerbanks" type="button" role="tab" aria-controls="powerbanks" aria-selected="false">Power Banks</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="cases-tab" data-bs-toggle="pill" data-bs-target="#cases" type="button" role="tab" aria-controls="cases" aria-selected="false">Cases</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="screen-tab" data-bs-toggle="pill" data-bs-target="#screen" type="button" role="tab" aria-controls="screen" aria-selected="false">Screen Protectors</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="smartwatches-tab" data-bs-toggle="pill" data-bs-target="#smartwatches" type="button" role="tab" aria-controls="smartwatches" aria-selected="false">Smartwatches</button>
+            </li>
+          </ul>
+          <!-- Tab Content -->
+          <div class="tab-content" id="accessoriesTabContent">
+            <!-- Chargers Tab -->
+            <div class="tab-pane fade show active" id="chargers" role="tabpanel" aria-labelledby="chargers-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                <div class="col">
+                  <div class="card h-100 product-card" data-name="Fast Charger 25W USB-C" data-price="7500">
+                    <img src="images/fast-charger.jpg" class="card-img-top" alt="Fast Charger" />
+                    <div class="card-body">
+                      <h6 class="card-title">Fast Charger 25W USB-C</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 7,500.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Add more charger products here, each with data-name and data-price -->
+              </div>
+            </div>
+            <!-- Earphones Tab -->
+            <div class="tab-pane fade" id="earphones" role="tabpanel" aria-labelledby="earphones-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                <div class="col">
+                  <div class="card h-100 product-card" data-name="Wireless Earbuds Pro" data-price="18000">
+                    <img src="images/earbuds.jpg" class="card-img-top" alt="Wireless Earbuds" />
+                    <div class="card-body">
+                      <h6 class="card-title">Wireless Earbuds Pro</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 18,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Add more earphones here -->
+              </div>
+            </div>
+            <!-- Power Banks Tab -->
+            <div class="tab-pane fade" id="powerbanks" role="tabpanel" aria-labelledby="powerbanks-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                <div class="col">
+                  <div class="card h-100 product-card" data-name="Power Bank 20000mAh" data-price="15000">
+                    <img src="images/powerbank.jpg" class="card-img-top" alt="Power Bank" />
+                    <div class="card-body">
+                      <h6 class="card-title">Power Bank 20000mAh</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 15,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Add more power banks here -->
+              </div>
+            </div>
+            <!-- Cases Tab -->
+            <div class="tab-pane fade" id="cases" role="tabpanel" aria-labelledby="cases-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                <div class="col">
+                  <div class="card h-100 product-card" data-name="Silicone Phone Case" data-price="3500">
+                    <img src="images/phone-case.jpg" class="card-img-top" alt="Phone Case" />
+                    <div class="card-body">
+                      <h6 class="card-title">Silicone Phone Case</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 3,500.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Add more cases here -->
+              </div>
+            </div>
+            <!-- Screen Protectors Tab -->
+            <div class="tab-pane fade" id="screen" role="tabpanel" aria-labelledby="screen-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                <div class="col">
+                  <div class="card h-100 product-card" data-name="Tempered Glass Screen Protector" data-price="2000">
+                    <img src="images/screen-protector.jpg" class="card-img-top" alt="Screen Protector" />
+                    <div class="card-body">
+                      <h6 class="card-title">Tempered Glass Screen Protector</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 2,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Add more screen protectors here -->
+              </div>
+            </div>
+            <!-- Smartwatches Tab -->
+            <div class="tab-pane fade" id="smartwatches" role="tabpanel" aria-labelledby="smartwatches-tab">
+              <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                <div class="col">
+                  <div class="card h-100 product-card" data-name="Smartwatch Series 8" data-price="35000">
+                    <img src="images/smartwatch.jpg" class="card-img-top" alt="Smartwatch" />
+                    <div class="card-body">
+                      <h6 class="card-title">Smartwatch Series 8</h6>
+                      <div class="text-danger fw-bold mb-2">NGN 35,000.00</div>
+                      <div class="mb-2 text-muted small">☆☆☆☆☆ (0)</div>
+                      <a href="#" class="btn btn-primary btn-sm w-100">Add to cart</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Add more smartwatches here -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
 
     <footer class="text-center text-lg-start">
       <div class="container">
@@ -711,20 +582,30 @@
     </footer>
     <script src="js/bootstrap.bundle.min.js"></script>
     <script>
-      const sidebar = document.getElementById("sidebarMenu");
-      const toggleBtn = document.getElementById("sidebarToggle");
-      const overlay = document.getElementById("sidebarOverlay");
-
-      toggleBtn.addEventListener("click", function () {
-        sidebar.classList.toggle("open");
-        overlay.style.display = sidebar.classList.contains("open")
-          ? "block"
-          : "none";
-      });
-
-      overlay.addEventListener("click", function () {
-        sidebar.classList.remove("open");
-        overlay.style.display = "none";
+      function filterProducts(section) {
+        const search = document.getElementById(section + 'Search').value.toLowerCase();
+        const price = document.getElementById(section + 'Price').value;
+        const [min, max] = price ? price.split('-').map(Number) : [null, null];
+        // Find the active tab-pane in this section
+        const tabContent = document.querySelector(`#${section}TabContent .tab-pane.active.show`);
+        if (!tabContent) return;
+        tabContent.querySelectorAll('.product-card').forEach(card => {
+          const name = card.getAttribute('data-name').toLowerCase();
+          const priceVal = parseInt(card.getAttribute('data-price'), 10);
+          let show = true;
+          if (search && !name.includes(search)) show = false;
+          if (min !== null && max !== null && (priceVal < min || priceVal > max)) show = false;
+          card.parentElement.style.display = show ? '' : 'none';
+        });
+      }
+      // Attach filter events
+      ['phone', 'laptop', 'accessories'].forEach(section => {
+        document.getElementById(section + 'Search').addEventListener('input', () => filterProducts(section));
+        document.getElementById(section + 'Price').addEventListener('change', () => filterProducts(section));
+        // Also filter on tab change
+        document.querySelectorAll(`#${section}Tab .nav-link`).forEach(tab => {
+          tab.addEventListener('shown.bs.tab', () => filterProducts(section));
+        });
       });
     </script>
   </body>
